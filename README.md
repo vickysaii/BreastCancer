@@ -1,33 +1,52 @@
-# Breast Cancer Prediction
+# 🎗️ Breast Cancer Prediction with a Neural Network
 
-A small neural network that predicts whether a breast tumour is **malignant** (cancer) or **benign** (not cancer) from 30 measurements.
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vickysaii/BreastCancer/blob/main/BreastCancer.ipynb)
 
-## Data
-The breast cancer dataset that comes with scikit-learn. Nothing to download. Label `0` = malignant, `1` = benign.
+Doctors measure features of cells taken from a breast lump. This project trains a small neural network to read those **30 measurements** and say whether the lump is **malignant** (cancer) or **benign** (not cancer).
 
-## How it works
-1. Load the data and explore it with pandas.
-2. Split it: 80% for training, 20% for testing.
-3. Scale all measurements to a similar range.
-4. Train a neural network (30 inputs, one hidden layer of 20, 2 outputs) for 10 rounds.
-5. Predict a new case from 30 values.
+---
 
-## Result
-About **94.7% accuracy** on the test data.
+## 🏆 Result
+**94.7% accuracy** on cases the model had never seen.
 
-## Run it
-Open the Colab badge above and run all cells. To run locally:
+## 🧠 How it works
 
+```mermaid
+flowchart LR
+    A[📥 30 measurements] --> B[⚖️ Scale values]
+    B --> C[🔵 Hidden layer: 20 neurons]
+    C --> D[🟢 Output: malignant or benign]
+```
+
+| Step | Detail |
+|---|---|
+| 📚 Data | scikit-learn's built-in breast cancer dataset |
+| ✂️ Split | 80% training, 20% testing |
+| 🤖 Model | TensorFlow / Keras, one hidden layer |
+| 🔁 Training | 10 rounds |
+| 🏷️ Labels | `0` = malignant, `1` = benign |
+
+The notebook ends with a ready-made example: enter 30 values and get a prediction.
+
+## 🚀 Run it
+Click the Colab button, or:
 ```bash
 pip install numpy pandas matplotlib scikit-learn tensorflow notebook
 jupyter notebook BreastCancer.ipynb
 ```
 
-> This is a learning project. It is not a medical tool.
+## 🔭 Next steps
+Report how many cancer cases are missed (recall), which matters more than accuracy here.
 
+> ⚕️ A learning project, not a medical tool.
 
-## Author
+---
 
-Annarapu Virupaksh ([@vickysaii](https://github.com/vickysaii))
+## 👨‍💻 Author
+
+**Annarapu Virupaksh (Vicky)**
+Generative AI · Agentic AI · Computer Vision
+GitHub: [@vickysaii](https://github.com/vickysaii)
+
+⭐ If this project helped you, give it a [star](https://github.com/vickysaii/BreastCancer).
